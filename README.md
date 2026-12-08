@@ -60,7 +60,8 @@ npm start
 
 完整的登录流程、接口契约、数据表设计和上线注意事项见前端仓库：
 
-- `docs/wechat-login.md`
+- 前端仓库：<https://github.com/EclipsedRex/runner-miniprogram>
+- 接入文档：<https://github.com/EclipsedRex/runner-miniprogram/blob/main/docs/wechat-login.md>
 
 ## 说明
 
