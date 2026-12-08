@@ -1,0 +1,14 @@
+{
+  "name": "runner-server",
+  "version": "1.0.0",
+  "private": true,
+  "description": "跑腿小程序登录示例后端：微信 code 换 openid、token 会话、头像上传",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "engines": {
+    "node": ">=16"
+  },
+  "license": "MIT"
+}
